@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: s4ctf
+name: S4CTF
+country: IR
+organizer:
+  name: s4sut
+  website: null
+website: http://s4ctf.peykar.io/
+description: S4CTF is a capture-the-flag competition organised by s4sut. The archive contains 1 edition(s), from 2021 to 2021.
+metadata:
+  established_year: 2021
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/614/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1329
+  url: https://ctftime.org/event/1329/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/S4CTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
