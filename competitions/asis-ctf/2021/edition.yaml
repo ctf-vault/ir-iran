@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: asis-ctf-2021
+competition_id: asis-ctf
+year: 2021
+name: ASIS CTF 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-10-22'
+  end: '2021-12-25'
+statistics:
+  participant_count: 186
+  challenge_count: null
+references:
+- title: CTFtime event 1416
+  url: https://ctftime.org/event/1416/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ASIS/2021/Finals
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1415
+  url: https://ctftime.org/event/1415/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ASIS/2021/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

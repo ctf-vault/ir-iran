@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: asis-ctf-2025
+competition_id: asis-ctf
+year: 2025
+name: ASIS CTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-09-06'
+  end: '2025-12-28'
+statistics:
+  participant_count: 260
+  challenge_count: null
+references:
+- title: CTFtime event 2613
+  url: https://ctftime.org/event/2613/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ASIS/2025/Finals
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2612
+  url: https://ctftime.org/event/2612/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ASIS/2025/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

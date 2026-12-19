@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: asis-ctf
+edition_year: 2018
+division_id: null
+name: Qualifiers
+original_name: 2018 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2018-04-28'
+  end: '2018-04-30'
+statistics:
+  challenge_count: 1
+  participant_count: 159
+references:
+- title: CTFtime event 568
+  url: https://ctftime.org/event/568/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ASIS/2018/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

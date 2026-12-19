@@ -1,0 +1,98 @@
+schema_version: '1.0'
+id: asis-ctf
+name: ASIS CTF
+country: IR
+organizer:
+  name: ASIS
+  website: null
+website: https://asisctf.com/
+description: ASIS CTF is a capture-the-flag competition organised by ASIS. The archive contains 10 edition(s), from 2017 to 2026.
+metadata:
+  established_year: 2017
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/55/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 364
+  url: https://ctftime.org/event/364/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 568
+  url: https://ctftime.org/event/568/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 620
+  url: https://ctftime.org/event/620/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 732
+  url: https://ctftime.org/event/732/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 805
+  url: https://ctftime.org/event/805/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 964
+  url: https://ctftime.org/event/964/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1111
+  url: https://ctftime.org/event/1111/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1415
+  url: https://ctftime.org/event/1415/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1416
+  url: https://ctftime.org/event/1416/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1574
+  url: https://ctftime.org/event/1574/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1725
+  url: https://ctftime.org/event/1725/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1952
+  url: https://ctftime.org/event/1952/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1953
+  url: https://ctftime.org/event/1953/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2211
+  url: https://ctftime.org/event/2211/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2403
+  url: https://ctftime.org/event/2403/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2612
+  url: https://ctftime.org/event/2612/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2613
+  url: https://ctftime.org/event/2613/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3033
+  url: https://ctftime.org/event/3033/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ASIS
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

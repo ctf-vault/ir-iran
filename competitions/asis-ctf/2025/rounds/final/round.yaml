@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: asis-ctf
+edition_year: 2025
+division_id: null
+name: Finals
+original_name: 2025 Finals
+sequence: 2
+type: final
+delivery: online
+description: null
+dates:
+  start: '2025-12-27'
+  end: '2025-12-28'
+statistics:
+  challenge_count: 33
+  participant_count: 260
+references:
+- title: CTFtime event 2613
+  url: https://ctftime.org/event/2613/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ASIS/2025/Finals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

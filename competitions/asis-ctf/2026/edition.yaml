@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: asis-ctf-2026
+competition_id: asis-ctf
+year: 2026
+name: ASIS CTF 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-08-29'
+  end: '2026-08-30'
+statistics:
+  participant_count: 289
+  challenge_count: null
+references:
+- title: CTFtime event 3033
+  url: https://ctftime.org/event/3033/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ASIS/2026/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

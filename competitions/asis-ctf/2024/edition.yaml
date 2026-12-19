@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: asis-ctf-2024
+competition_id: asis-ctf
+year: 2024
+name: ASIS CTF 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-09-21'
+  end: '2024-12-29'
+statistics:
+  participant_count: 114
+  challenge_count: null
+references:
+- title: CTFtime event 2403
+  url: https://ctftime.org/event/2403/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ASIS/2024/Finals
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2211
+  url: https://ctftime.org/event/2211/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ASIS/2024/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

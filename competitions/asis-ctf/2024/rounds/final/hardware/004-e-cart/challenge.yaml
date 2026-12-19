@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: asis-ctf-2024-final-hardware-004
+name: e_cart
+slug: 004-e-cart
+original_name: e_cart
+competition_id: asis-ctf
+edition_year: 2024
+division_id: null
+round_id: final
+category: hardware
+original_category: hw
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/ASIS/2024/Finals/hw/e_cart
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

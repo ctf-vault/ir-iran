@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: asis-ctf
+edition_year: 2019
+division_id: null
+name: Finals
+original_name: 2019 Finals
+sequence: 2
+type: final
+delivery: online
+description: null
+dates:
+  start: '2019-11-15'
+  end: '2019-11-17'
+statistics:
+  challenge_count: 5
+  participant_count: 81
+references:
+- title: CTFtime event 805
+  url: https://ctftime.org/event/805/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ASIS/2019/Finals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

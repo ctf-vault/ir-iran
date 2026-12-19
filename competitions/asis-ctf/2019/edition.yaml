@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: asis-ctf-2019
+competition_id: asis-ctf
+year: 2019
+name: ASIS CTF 2019
+status: completed
+verification: verified
+dates:
+  start: '2019-04-20'
+  end: '2019-11-17'
+statistics:
+  participant_count: 114
+  challenge_count: null
+references:
+- title: CTFtime event 805
+  url: https://ctftime.org/event/805/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ASIS/2019/Finals
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 732
+  url: https://ctftime.org/event/732/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ASIS/2019/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

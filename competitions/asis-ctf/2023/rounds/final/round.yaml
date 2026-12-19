@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: final
+competition_id: asis-ctf
+edition_year: 2023
+division_id: null
+name: Finals
+original_name: 2023 Finals
+sequence: 2
+type: final
+delivery: online
+description: null
+dates:
+  start: '2023-12-29'
+  end: '2023-12-30'
+statistics:
+  challenge_count: 22
+  participant_count: 170
+references:
+- title: CTFtime event 1953
+  url: https://ctftime.org/event/1953/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ASIS/2023/Finals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null
