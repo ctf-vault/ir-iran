@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: tmuctf-2021
+competition_id: tmuctf
+year: 2021
+name: TMUCTF 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-09-08'
+  end: '2021-09-10'
+statistics:
+  participant_count: 113
+  challenge_count: null
+references:
+- title: CTFtime event 1427
+  url: https://ctftime.org/event/1427/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TMUCTF/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
