@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: razictf-2020
+competition_id: razictf
+year: 2020
+name: RaziCTF 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-10-26'
+  end: '2020-10-28'
+statistics:
+  participant_count: 45
+  challenge_count: null
+references:
+- title: CTFtime event 1167
+  url: https://ctftime.org/event/1167/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/RaziCTF/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
