@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: nowruz-ctf-2025-main-crypto-005
+name: circular-maze
+slug: 005-circular-maze
+original_name: circular-maze
+competition_id: nowruz-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: AliGhaffarian
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/FlagMotori/Nowruz1404
+  commit: 585dcd38357c2a4d0089d3d542347381136db203
+  original_path: crypto/circular-maze
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: FlagMotori
+  redistribution: permitted
+  attribution_required: true
+  attribution: Copyright (c) 2025 FlagMotori (MIT License)
+  permission_reference: https://github.com/FlagMotori/Nowruz1404/blob/main/LICENSE
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Organizer repository
+  url: https://github.com/FlagMotori/Nowruz1404
+  type: official_repository
+  accessed: '2026-12-15'
+verification: unverified
+notes: null

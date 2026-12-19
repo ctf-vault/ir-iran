@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: nowruz-ctf
+name: Nowruz
+country: IR
+organizer:
+  name: FlagMotori
+  website: null
+website: https://1404.fmc.tf/
+description: Nowruz is a capture-the-flag competition organised by FlagMotori.
+metadata:
+  established_year: 2025
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: Organizer repository
+  url: https://github.com/FlagMotori/Nowruz1404
+  type: official_repository
+  accessed: '2026-12-15'
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1221/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2601
+  url: https://ctftime.org/event/2601/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Nowruz
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

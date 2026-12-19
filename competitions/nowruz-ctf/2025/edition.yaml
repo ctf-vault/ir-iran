@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: nowruz-ctf-2025
+competition_id: nowruz-ctf
+year: 2025
+name: Nowruz 1404
+status: completed
+verification: verified
+dates:
+  start: '2025-03-15'
+  end: '2025-03-16'
+statistics:
+  participant_count: 35
+  challenge_count: 39
+references:
+- title: Organizer repository
+  url: https://github.com/FlagMotori/Nowruz1404
+  type: official_repository
+  accessed: '2026-12-15'
+- title: CTFtime event 2601
+  url: https://ctftime.org/event/2601/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Nowruz/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: Edition year is 2025 (Gregorian) corresponding to Nowruz 1404 (Solar Hijri) branding used by organizers.

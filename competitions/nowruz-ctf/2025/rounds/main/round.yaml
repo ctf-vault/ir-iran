@@ -1,0 +1,32 @@
+schema_version: '1.0'
+id: main
+competition_id: nowruz-ctf
+edition_year: 2025
+division_id: null
+name: Main
+original_name: Nowruz 1404
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2025-03-15'
+  end: '2025-03-16'
+statistics:
+  challenge_count: 39
+  participant_count: 35
+references:
+- title: Organizer repository
+  url: https://github.com/FlagMotori/Nowruz1404
+  type: official_repository
+  accessed: '2026-12-15'
+- title: CTFtime event 2601
+  url: https://ctftime.org/event/2601/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Nowruz/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null
