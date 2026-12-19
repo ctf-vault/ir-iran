@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: crypto-ctf-2025-main-crypto-019
+name: Phoney
+slug: 019-phoney
+original_name: Phoney
+competition_id: crypto-ctf
+edition_year: 2025
+division_id: null
+round_id: main
+category: crypto
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/Crypto/2025/Phoney
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: corroborated
+notes: 'Category assigned by curator from available evidence: Crypto CTF is a crypto-only event (https://ctftime.org/ctf/317/); challenge materials contain cryptographic code. Source archive had no category label; original_category remains null.'

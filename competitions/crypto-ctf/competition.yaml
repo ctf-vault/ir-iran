@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: crypto-ctf
+name: Crypto CTF
+country: IR
+organizer:
+  name: ASIS
+  website: null
+website: https://cr.yp.toc.tf/
+description: Crypto CTF is a capture-the-flag competition organised by ASIS. The archive contains 5 edition(s), from 2021 to 2025.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/317/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1258
+  url: https://ctftime.org/event/1258/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1573
+  url: https://ctftime.org/event/1573/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1857
+  url: https://ctftime.org/event/1857/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2210
+  url: https://ctftime.org/event/2210/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2577
+  url: https://ctftime.org/event/2577/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Crypto
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
